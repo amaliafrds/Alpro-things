@@ -1,0 +1,39 @@
+package Class;
+
+public class TransaksiModel {
+    private int quantity, price;
+    private String name;
+
+    public TransaksiModel() {
+    }
+
+    public TransaksiModel(int quantity, int price, String name) {
+        this.quantity = quantity;
+        this.price = price;
+        this.name = name;
+    }
+
+    public int getQuantity() {
+        return quantity;
+    }
+
+    public void setQuantity(int quantity) {
+        this.quantity = quantity;
+    }
+
+    public int getPrice() {
+        return price;
+    }
+
+    public void setPrice(int price) {
+        this.price = price;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+}
